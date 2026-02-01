@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64", "setuptools-scm"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "quick-note"
+version = "1.0.0"
+description = "Append timestamped notes to daily markdown files from anywhere"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Bret Wortman"}]
+
+[project.scripts]
+note = "quick_note:main"
